@@ -61,10 +61,13 @@
                         <td><?= $result['number_phone']?></td>
                         <td><?= $result['password']?></td>
                         <td class="d-flex justify-content-center gap-2">
-                            <button class="btn btn-info">Update</button>
-                            <button class="btn btn-danger">Delete</button>
-                        </td>
-                        
+                           <form action="update.php" method="POST">
+                              <button name="update" value="<?= $result['id'] ?>" class="btn btn-info">Update</button>
+                           </form>
+                            <form action="delete.php" method="POST">
+                                <button name="delete" value="<?= $result['id'] ?>" class="btn btn-danger">Delete</button>
+                            </form>   
+                        </td>                    
                     </tr>
 
                     <?php

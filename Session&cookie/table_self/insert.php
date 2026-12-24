@@ -11,7 +11,7 @@ if(isset($_POST['btn_submit'])){
     try{
         $interted = mysqli_query($Check,$insert);
         $_SESSION['message']= "Inserted succesfully";
-        header("location:view.php");
+        header("Location:view.php");
         exit();
     }catch(mysqli_sql_exception $r){
         echo $r->getMessage();
